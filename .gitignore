@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+*.sqlite
+.DS_Store
+
+# New runs stay local until you have read them. Use `git add -f` to publish one.
+results/single_turn_*.json
+results/multi_turn_*.json
+results/judge_*.json
